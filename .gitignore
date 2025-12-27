@@ -1,0 +1,19 @@
+# Arduino build files
+*.hex
+*.eep
+*.elf
+*.map
+*.sym
+*.lss
+*.lst
+*.srec
+
+# IDE files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Build directories
+build/
+.build/
